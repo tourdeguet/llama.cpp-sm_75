@@ -1,0 +1,16 @@
+# Build outputs
+llama-fork-v2/build/
+build/
+*.o
+*.obj
+*.so
+*.so.*
+*.dll
+*.exe
+
+# Local scratch / IDE
+.vscode/
+.idea/
+*.log
+__pycache__/
+*.pyc

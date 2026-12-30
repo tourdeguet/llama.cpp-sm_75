@@ -1,0 +1,12 @@
+llama.cpp-sm_75
+Copyright 2026 eloperadorcosmico
+
+This repository contains modifications, build scripts, and documentation
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project is based on llama.cpp (https://github.com/ggml-org/llama.cpp):
+  Copyright (c) 2023-2026 The ggml authors
+  Licensed under the MIT License (see llama-fork-v2/LICENSE).
+
+Third-party components bundled inside llama-fork-v2/vendor/ and elsewhere
+retain their respective original licenses.
